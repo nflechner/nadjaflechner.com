@@ -39,6 +39,15 @@
             margin: 0;
         }
         
+        .role-title a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .role-title a:hover {
+            text-decoration: underline;
+        }
+        
         .date-location {
             color: #666;
             margin-left: 10px;
@@ -100,25 +109,26 @@
                     These are some topics and questions I'm interested in, and hoping to research more:
                 </p>
                 <ul>
-                    <li>Where can AI create meaningful efficiency gains in research?</li>
-                    <li>How can we ensure AI developments proceed safely and responsibly?</li>
+                    <li>Alignment
+                        <ul>
+                            <li>What should AI be aligned 'to'?</li>
+                            <li>Do we have to solve ethics before we can solve alignment?</li>
+                            <li>Are human values incoherent at the limit - and what does that mean for alignment?</li>
+                        </ul>
+                    </li>
+                    <li>Who should decide on model specs? Should models try to "steer in good directions" or be neutral? What would 'being neutral' mean?</li>
+                    <li>Are there useful analogies from how humans trust and oversee other humans (and organisations) that are not yet being considered in AI governance and oversight?</li>
                     <li>How can forecasting techniques be leveraged for better institutional decision making?</li>
+                    <li>How forecastable are AI futures? How does AI futures forecasting influence resource allocation?</li>
                     <li>What impacts will increased AI adoption have on societal discourse, democratic processes, and public opinion formation?</li>
-                    <li>Which applications of remote sensing can deliver positive societal impact?</li>
                 </ul>
             </div>
 
-            <div class="research-services">
-                <h3>Research Services</h3>
-                <p>
-                    I hope to be of use for the non-profit sector, and for organizations that are looking to leverage AI and research to achieve their goals. Based on my background, I can help with the following services:
-                </p>
+            <div class="recent-work">
+                <h3>Recent Work</h3>
                 <ul>
-                    <li>Data analysis and visualization</li>
-                    <li>Quantitative research</li>
-                    <li>Automating processes with AI</li>
-                    <li>Finding ways to make your work more efficient</li>
-                    <li>Literature reviews</li>
+                    <li><a href="https://www.lesswrong.com/posts/RydL9hcCDaiLAqX5E/when-will-it-become-safe-to-defer-to-ai">When will it become safe to defer to AI?</a></li>
+                    <li><a href="https://forecastingresearch.org/research/ai-progress-accuracy-update">How accurate have AI progress forecasts been so far?</a></li>
                 </ul>
             </div>
 
@@ -126,64 +136,65 @@
     </div>
     
     <h2 id="work-experience">Work Experience</h2>
-    
+
     <div class="flex-container">
-        <h3 class="role-title">Data Analyst at the Forecasting Research Institute</h3>
+        <h3 class="role-title">Data Analyst at <a href="https://forecastingresearch.org">Forecasting Research Institute</a></h3>
         <span class="date-location">Jun 2025 – Present | Remote</span>
     </div>
-    <p>
-        Supporting forecasting research by analyzing tournament data, designing experiments, and creating visualizations to understand prediction accuracy and aggregation methods. The role spans the full research pipeline from collecting historical data and running literature reviews to writing methods sections for policy reports and helping execute forecasting tournaments.
-    </p>
+    <ul>
+        <li>Exploring how forecasting can enhance decision-making processes, especially about AI (via our <a href="https://leap.forecastingresearch.org">LEAP project</a>).</li>
+        <li>Enabling research through internal software (data engineering, AI infrastructure)</li>
+    </ul>
 
     <div class="flex-container">
-        <h3 class="role-title">Research Assistant at the Forecasting Research Institute</h3>
+        <h3 class="role-title">Research Assistant at <a href="https://forecastingresearch.org">Forecasting Research Institute</a></h3>
         <span class="date-location">Dec 2024 – Jun 2025 | Remote</span>
     </div>
-    <p>
-        At the Forecasting Research Institute, I contributed to research projects, and have implemented LLM-based solutions to increase the efficiency of their research.
-    </p>
-    
-    <div class="flex-container">
-        <h3 class="role-title">Independent Researcher at Umeå University</h3>
-        <span class="date-location">Nov 2024 – Feb 2025 | Remote</span>
-    </div>
-    <p>
-        Continuing work developed for my MSc thesis, where I developed a weakly supervised model to automatically segment permafrost land structures from aerial images. This work enables efficient tracking of changes in permafrost areas in northern Scandinavia, a process previously done mostly manually.
+    <ul>
+        <li>Assisted project leads (e.g. data analysis, literature reviews).</li>
+        <li>Implemented LLM-based solutions to increase the efficiency of FRI’s research.</li>
+    </ul>
 
-    </p>
-    
     <div class="flex-container">
-        <h3 class="role-title">Research Intern at Infoplaza</h3>
-        <span class="date-location">Sep 2023 – Feb 2024 | Houten, Netherlands</span>
+        <h3 class="role-title">Independent Researcher at <a href="https://www.umu.se/en/">Umeå University</a></h3>
+        <span class="date-location">Nov 2024 – Feb 2025 | Umeå, Sweden</span>
     </div>
-    <p>
-        Researched the applicability of generative adversarial networks (GANs) for cloud cover prediction, specifically nowcasting. Conducted this work as a 6-month independent research project, implementing solutions using PyTorch and cloud computing technologies.
-    </p>
-    
+    <ul>
+        <li>Continuation of MSc work - building a weakly supervised model for automatic segmentation of permafrost land structures from aerial images, enables efficient change tracking in northern Scandinavia, a previously manual process.</li>
+    </ul>
+
     <div class="flex-container">
-        <h3 class="role-title">Analyst at SHIFT Invest</h3>
-        <span class="date-location">Apr 2023 – Jul 2023 | Amstelveen, Netherlands</span>
+        <h3 class="role-title">Deep Learning Research Intern at <a href="https://www.infoplaza.com">Infoplaza</a></h3>
+        <span class="date-location">Sep 2023 – Feb 2024 | Houten, NL</span>
     </div>
-    <p>
-        Worked at an impact venture capital firm investing in sustainable start-ups and scale-ups. As part of the 'Green Industries' team, I handled incoming dealflow, conducted technology deep-dives, and analyzed technological, financial, and market risks/opportunities for various startups.
-    </p>
-    
+    <ul>
+        <li>Researched the applicability of conditional generative adversarial networks (CGANs) for cloud cover nowcasting, as a 6-month independent research project implemented in PyTorch with cloud computing technologies.</li>
+    </ul>
+
     <div class="flex-container">
-        <h3 class="role-title">Teaching Assistant at University College Groningen</h3>
-        <span class="date-location">Mar 2021 – Jul 2021 | Groningen, Netherlands</span>
+        <h3 class="role-title">Intern Analyst (Venture Capital) at <a href="https://shiftinvest.com">SHIFT Invest</a></h3>
+        <span class="date-location">Apr 2023 – Jul 2023 | Amstelveen, NL</span>
     </div>
-    <p>
-        As a TA for Artificial Intelligence and Data Science courses, I wrote lesson plans, created course materials, developed the course syllabus, and taught classes.<br>
-    </p>
-    
+    <ul>
+        <li>Handled incoming dealflow, conducted technology deep-dives into Green Tech proposals, and analyzed technological, financial, and market risks and opportunities, presenting these internally.</li>
+    </ul>
+
     <div class="flex-container">
-        <h3 class="role-title">PhD Research Assistant at VU Amsterdam</h3>
-        <span class="date-location">Aug 2019 – Mar 2021 | Amsterdam, Netherlands</span>
+        <h3 class="role-title">Teaching Assistant at <a href="https://www.rug.nl/ucg/">University College Groningen</a></h3>
+        <span class="date-location">Sep 2019 – Jul 2021 | Groningen, NL</span>
     </div>
-    <p>
-        Assisted PhD students with their research during data collection and interview phases (transcribing), as well as document formatting and proofreading.
-    </p>
-    
+    <ul>
+        <li>Teaching assistant for Introduction to AI and Data Science (6 hr/week each): wrote lesson plans, created course materials, developed the course syllabus, and taught classes.</li>
+    </ul>
+
+    <div class="flex-container">
+        <h3 class="role-title">PhD Research Assistant at <a href="https://vu.nl/en">VU Amsterdam</a></h3>
+        <span class="date-location">Aug 2019 – Mar 2021 | Amsterdam, NL</span>
+    </div>
+    <ul>
+        <li>Assisted PhD students with their research during data collection and interview phases (transcribing), as well as document formatting and proofreading.</li>
+    </ul>
+
     <h2 id="education">Education</h2>
     
     <div class="flex-container">
